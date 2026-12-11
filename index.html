@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nikola To-Do — Offline Android App by P.SARKAR</title>
+  <meta name="description" content="Nikola To-Do is a fast, 100% offline Android to-do list app by P.SARKAR with Apple-inspired design, exact reminders, gallery wallpapers, and zero ads or accounts." />
+  <link rel="icon" type="image/png" href="./assets/logo-on-off.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="page-frame">
+    <!-- Top Editorial Navigation Bar -->
+    <header class="topbar">
+      <a class="brand-mark" href="#top">NIKOLA TO-DO</a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#about">ABOUT</a>
+        <a href="#features">FEATURES</a>
+        <a href="#design">DESIGN</a>
+        <a href="#downloads">DOWNLOADS</a>
+      </nav>
+
+      <button class="menu-btn" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileDrawer">
+        <span class="menu-lines" aria-hidden="true"></span>
+        <span>MENU</span>
+      </button>
+    </header>
+
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <a href="#about">ABOUT</a>
+      <a href="#features">FEATURES</a>
+      <a href="#design">DESIGN</a>
+      <a href="#downloads">DOWNLOADS</a>
+      <a href="https://github.com/nikola36900-debug/Nikola-To-do" target="_blank" rel="noopener">GITHUB REPO</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="hero-meta-row">
+        <p class="eyebrow">
+          / CRAFTING<br />
+          CALM PRODUCTIVITY<br />
+          BEYOND ORDINARY.
+        </p>
+
+        <div class="orbit-badge" aria-hidden="true">
+          <div class="orbit-ring">
+            <span class="orbit-dot"></span>
+          </div>
+          <div class="orbit-text">
+            <span>AN</span>
+            <span>OFFLINE</span>
+            <span>ANDROID</span>
+            <span>APP</span>
+            <span class="orbit-year">BY P.SARKAR · 2026</span>
+          </div>
+          <span class="star-accent">✦</span>
+        </div>
+      </div>
+
+      <div class="hero-title-wrap">
+        <h1 class="display-title">NIKOLA</h1>
+        <div class="display-sub-row">
+          <span class="display-title">TO-DO</span>
+          <span class="hero-star" aria-hidden="true">✦</span>
+        </div>
+      </div>
+
+      <!-- Deep Ocean Teal Sculptural Banner -->
+      <div class="hero-banner">
+        <div class="banner-col-left">
+          <ul class="micro-list">
+            <li>LOCAL SQLITE STORAGE</li>
+            <li>EXACT ALARM REMINDERS</li>
+            <li>APPLE-INSPIRED BENTO UI</li>
+            <li>GALLERY WALLPAPERS</li>
+          </ul>
+          <span class="short-rule"></span>
+        </div>
+
+        <div class="banner-centerpiece">
+          <div class="logo-sculpture">
+            <div class="sculpture-glow"></div>
+            <img src="./assets/logo-on-off.png" alt="Nikola To-Do ON/OFF Logo" class="sculpture-logo" />
+            <div class="sculpture-pill">
+              <span class="pill-dot"></span>
+              <span>v1.2.0 RELEASE · 1s LAUNCH</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="banner-col-right">
+          <div class="micro-note">
+            <span>PRIVACY</span>
+            <span>SPEED</span>
+            <span>CLARITY</span>
+            <span class="short-rule"></span>
+          </div>
+          <a class="btn-ivory" href="./Nikola-To-Do-v1.2.0.apk" download="Nikola-To-Do-v1.2.0.apk">
+            <span>DOWNLOAD APK</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Split: Visual + About -->
+    <section class="editorial-split" id="about">
+      <div class="split-left">
+        <div class="panel-top-meta">
+          <span>NIKOLA ©2026</span>
+          <span>/ 01</span>
+        </div>
+        <div class="split-visual-box">
+          <img src="./assets/screen-light.png" alt="Nikola To-Do Apple Light Bento UI" class="split-screenshot" />
+        </div>
+        <div class="panel-bottom-meta">
+          <span>CLEAN DESIGN</span>
+          <span>ZERO ACCOUNTS</span>
+        </div>
+      </div>
+
+      <div class="split-right">
+        <p class="eyebrow">/ ABOUT</p>
+        <h2 class="section-headline">
+          A FOCUSED<br />
+          TO-DO APP FOR<br />
+          DAILY CLARITY.
+        </h2>
+
+        <div class="about-body-grid">
+          <p class="body-copy">
+            Nikola To-Do is a native Kotlin and Jetpack Compose Android app engineered to stay fast, private, and dependable. Every task, timestamp, reminder, and custom gallery background is stored directly on your phone—no sign-in, no internet required, no ads, and no subscriptions.
+          </p>
+          <div class="about-mini-card">
+            <img src="./assets/screen-dark.png" alt="Nikola To-Do Dark Mode Card Preview" class="mini-card-img" />
+            <span class="mini-star" aria-hidden="true">✦</span>
+          </div>
+        </div>
+
+        <div class="about-tags">
+          <span>KOTLIN &amp; COMPOSE</span>
+          <span>OFFLINE SQLITE</span>
+          <span>EXACT ALARMS</span>
+          <span>MADE BY P.SARKAR</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Crimson Numbers Strip -->
+    <section class="crimson-strip" aria-label="App Highlights">
+      <div class="strip-title">
+        <h2>NUMBERS<br />THAT TELL<br />THE STORY.</h2>
+      </div>
+      <div class="strip-metric">
+        <div class="metric-value">100%</div>
+        <div class="metric-label">OFFLINE &amp; PRIVATE<br />NO ADS OR ACCOUNTS</div>
+      </div>
+      <div class="strip-metric">
+        <div class="metric-value">1.0s</div>
+        <div class="metric-label">OPENING ANIMATION<br />ZERO LAUNCH DELAY</div>
+      </div>
+      <div class="strip-metric">
+        <div class="metric-value">API 24+</div>
+        <div class="metric-label">ANDROID 7.0 TO 15+<br />FULL COMPATIBILITY</div>
+      </div>
+    </section>
+
+    <!-- Dark Bento Feature Showcase -->
+    <section class="features-section" id="features">
+      <p class="eyebrow">/ ALL FEATURES</p>
+
+      <div class="bento-grid">
+        <article class="bento-card bento-large">
+          <div class="bento-card-bg"></div>
+          <div class="bento-header">
+            <span class="bento-num">01</span>
+            <a class="circle-arrow" href="#downloads" aria-label="Jump to downloads">→</a>
+          </div>
+          <div class="bento-center-word">TIMESTAMPS &amp; LIFECYCLE</div>
+          <div class="bento-footer">
+            <h3>TASKS, NOTES, PRIORITIES &amp; EXACT TIMES</h3>
+            <p>
+              Create tasks with a required title, optional notes, and <strong>High / Normal / Low</strong> priority. Every task records its <strong>creation date &amp; time</strong>, saves a <strong>completion timestamp</strong> when checked off, and automatically clears that completion time if marked incomplete again—saving a fresh timestamp the next time you finish it.
+            </p>
+          </div>
+        </article>
+
+        <div class="bento-stack">
+          <article class="bento-card bento-small">
+            <div class="bento-header">
+              <span class="bento-num">02</span>
+              <a class="circle-arrow" href="#downloads" aria-label="Jump to downloads">→</a>
+            </div>
+            <div class="bento-footer">
+              <h3>OFFLINE REMINDERS &amp; CLOSED-APP ALERTS</h3>
+              <p>
+                Pick 1-tap presets (<strong>In 1 hour</strong>, <strong>Tonight 8 PM</strong>, <strong>Tomorrow 9 AM</strong>) or custom date &amp; time. Uses <code>AlarmManager</code> to fire notifications even when the app is closed, includes a <strong>Mark Done</strong> notification action, reschedules on phone reboot, and guides you cleanly through Android 12+/13+ notification &amp; alarm settings.
+              </p>
+            </div>
+          </article>
+
+          <article class="bento-card bento-small">
+            <div class="bento-header">
+              <span class="bento-num">03</span>
+              <a class="circle-arrow" href="#downloads" aria-label="Jump to downloads">→</a>
+            </div>
+            <div class="bento-footer">
+              <h3>APPLE BENTO UI, SEARCH, SORT &amp; WALLPAPER</h3>
+              <p>
+                Live <strong>Progress Ring</strong> &amp; <strong>Focus</strong> overview cards, instant search across titles, notes &amp; priorities, separate <strong>Active</strong> and <strong>Done</strong> tabs, sort by <strong>Due date</strong> or <strong>Creation time</strong>, clear <strong>OVERDUE</strong> badges, haptic check-off feedback, <strong>Apple Light / Dark</strong> themes, and a <strong>Gallery Background Picker</strong> with readability dim slider.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download & Dual Phone Mockups Section -->
+    <section class="download-section" id="downloads">
+      <div class="download-left">
+        <p class="eyebrow">/ READY TO INSTALL</p>
+        <h2 class="cta-headline">
+          DOWNLOAD<br />
+          FOR YOUR<br />
+          ANDROID.
+        </h2>
+
+        <div class="apk-cards">
+          <div class="apk-box apk-primary">
+            <div class="apk-meta">
+              <span class="apk-tag">RECOMMENDED · SIGNED RELEASE</span>
+              <h3>Nikola-To-Do-v1.2.0.apk</h3>
+              <p>Package: <code>com.psarkar.nikolatodo</code> &bull; Version 1.2.0 &bull; v2 + v3 Signed &bull; 6.68 MB</p>
+            </div>
+            <a class="btn-crimson" href="./Nikola-To-Do-v1.2.0.apk" download="Nikola-To-Do-v1.2.0.apk">
+              <span>DOWNLOAD RELEASE APK</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+
+          <div class="apk-box">
+            <div class="apk-meta">
+              <span class="apk-tag">DEVELOPER / TEST BUILD</span>
+              <h3>Nikola-To-Do-v1.2.0-debug.apk</h3>
+              <p>Debuggable APK for USB testing &amp; logcat inspection &bull; <code>com.psarkar.nikolatodo</code> &bull; 9.78 MB</p>
+            </div>
+            <a class="btn-outline" href="./Nikola-To-Do-v1.2.0-debug.apk" download="Nikola-To-Do-v1.2.0-debug.apk">
+              <span>DOWNLOAD DEBUG APK</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="install-steps">
+          <div class="eyebrow">/ HOW TO INSTALL ON ANDROID</div>
+          <ol>
+            <li>Tap <strong>Download Release APK</strong> above on your Android phone.</li>
+            <li>Open your phone's <strong>Files / Downloads</strong> app and tap <code>Nikola-To-Do-v1.2.0.apk</code>.</li>
+            <li>If prompted, tap <strong>Settings → Allow from this source</strong>, then tap <strong>Install</strong>.</li>
+          </ol>
+        </div>
+
+        <div class="contact-block">
+          <span>BUILT BY P.SARKAR</span>
+          <a href="https://github.com/nikola36900-debug/Nikola-To-do" target="_blank" rel="noopener">
+            GITHUB.COM/NIKOLA36900-DEBUG/NIKOLA-TO-DO
+          </a>
+        </div>
+      </div>
+
+      <!-- Dual Phone Mockups Showcase -->
+      <div class="download-phones" id="design">
+        <div class="phone-mockup phone-front">
+          <div class="phone-notch"></div>
+          <img src="./assets/screen-light.png" alt="Nikola To-Do Apple Light Screen" />
+        </div>
+        <div class="phone-mockup phone-back">
+          <div class="phone-notch"></div>
+          <img src="./assets/screen-dark.png" alt="Nikola To-Do Dark Mode Screen" />
+        </div>
+      </div>
+
+      <div class="download-right-note">
+        <span class="footer-star" aria-hidden="true">✦</span>
+        <p class="eyebrow">
+          CLEAN<br />
+          OFFLINE<br />
+          PRIVATE<br />
+          BUILT FOR<br />
+          DAILY FOCUS.
+        </p>
+        <span class="short-rule"></span>
+        <div class="version-pills">
+          <span class="v-pill">v1.2.0</span>
+          <span class="v-pill">SQLite</span>
+          <span class="v-pill">Kotlin</span>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <span>NIKOLA TO-DO &bull; MADE BY P.SARKAR</span>
+      <span>100% OFFLINE ANDROID APPLICATION</span>
+    </footer>
+  </div>
+
+  <script>
+    const menuBtn = document.getElementById("menuToggle");
+    const drawer = document.getElementById("mobileDrawer");
+    menuBtn.addEventListener("click", () => {
+      const open = drawer.hasAttribute("hidden");
+      if (open) {
+        drawer.removeAttribute("hidden");
+        menuBtn.setAttribute("aria-expanded", "true");
+      } else {
+        drawer.setAttribute("hidden", "");
+        menuBtn.setAttribute("aria-expanded", "false");
+      }
+    });
+    drawer.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        drawer.setAttribute("hidden", "");
+        menuBtn.setAttribute("aria-expanded", "false");
+      });
+    });
+  </script>
+</body>
+</html>

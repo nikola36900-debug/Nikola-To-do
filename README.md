@@ -6,7 +6,8 @@ An offline-first native Android to-do list app built with Kotlin, Jetpack Compos
 
 ## Download APK
 
-- **[Nikola-To-Do-v1.2.0.apk](./Nikola-To-Do-v1.2.0.apk)** (`v1.2.0`, `com.psarkar.nikolatodo`, Android 7.0+ / API 24+)
+- **[Nikola-To-Do-v1.2.0.apk](./Nikola-To-Do-v1.2.0.apk)** (`v1.2.0` Release, `com.psarkar.nikolatodo`, 6.68 MB, Android 7.0+ / API 24+)
+- **[Nikola-To-Do-v1.2.0-debug.apk](./Nikola-To-Do-v1.2.0-debug.apk)** (`v1.2.0` Debug build, 9.78 MB)
 
 Tap the APK link above on GitHub (using **View raw** / **Download**) to download and install it directly on your Android phone.
 
